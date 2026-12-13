@@ -57,6 +57,13 @@ function Home({ project, onProjectChange, onNavigate, onLogout }: Props) {
         >
           Se tidligere registrerte saker
         </button>
+
+        <button
+          onClick={() => onNavigate("avviksmart")}
+          className={`${secondaryButton} w-full text-base md:col-span-2 md:w-auto md:justify-self-center md:px-10`}
+        >
+          Administrer avvik i AvvikSmart
+        </button>
       </div>
     </Screen>
   );

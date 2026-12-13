@@ -39,6 +39,10 @@ Etter innlogging velger brukeren mellom to innganger:
 
 Under **Mine avvik** følger brukeren status (mottatt, under behandling, lukket) og svarer på spørsmål i en tråd per avvik.
 
+**AvvikSmart** er appen for administrasjon av avvik. Den har dashbord, avviksoversikt, redigering og kommentarer. AvvikSmart lagrer avvikene i nettleseren (localStorage). Tale blir transkribert av OpenAI når backenden har en nøkkel, ellers av nettleseren.
+
+Tester: `npm test`
+
 Designvalgene bygger på funnene fra brukertestene:
 
 - Tale og bilde er valgfritt. Det holder med enten beskrivelse eller bilde (4 av 7 trodde begge var påkrevd).

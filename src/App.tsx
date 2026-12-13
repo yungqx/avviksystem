@@ -1,4 +1,5 @@
 import { useState } from "react";
+import AvvikSmart from "./AvvikSmart";
 import { PROJECTS, START_DEVIATIONS } from "./data";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
@@ -73,6 +74,8 @@ function App() {
           onBack={toHub}
         />
       );
+    case "avviksmart":
+      return <AvvikSmart onExit={toHub} />;
     case "hub":
       return (
         <Home

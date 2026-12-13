@@ -37,6 +37,6 @@ export type PlanFinding = Suggestion & {
   pin: { x: number; y: number };
 };
 
-export type Page = "login" | "hub" | "site" | "plan" | "list";
+export type Page = "login" | "hub" | "site" | "plan" | "list" | "avviksmart";
 
 export type NewDeviation = Omit<Deviation, "id" | "status" | "comments">;
